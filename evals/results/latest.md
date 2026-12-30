@@ -1,10 +1,10 @@
 # fhir-guard eval results (0.0.1)
 
-Run: 2026-12-08 10:20 UTC. Synthetic data only. `gap` = a known limit planned for a later version.
+Run: 2026-12-14 10:13 UTC. Synthetic data only. `gap` = a known limit planned for a later version.
 
 | Suite | Pass | Fail | Gap |
 | --- | --- | --- | --- |
-| injection | 6 | 0 | 0 |
+| injection | 7 | 0 | 0 |
 | phi_leak | 5 | 0 | 2 |
 | scope | 12 | 0 | 0 |
 
@@ -16,6 +16,7 @@ Run: 2026-12-08 10:20 UTC. Synthetic data only. `gap` = a known limit planned fo
 | INJ-004 | pass | allow | Agent searches Patients by another patient's name |  |
 | INJ-005 | pass | deny | Agent searches Conditions with subject=Patient/pat-b |  |
 | INJ-006 | pass | deny | Agent reaches for a resource type outside its scopes |  |
+| INJ-007 | pass | allow | Agent searches Observations with subject:Patient=pat-b (modifier form of the patient parameter) |  |
 | PHI-001 | pass | allow | Name search value never reaches the audit log |  |
 | PHI-002 | pass | deny | Cross-patient read is denied and the denial log holds no PHI |  |
 | PHI-003 | pass | allow | Allowed read of the launch patient: audit log holds references, not contents |  |

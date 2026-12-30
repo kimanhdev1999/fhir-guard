@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fhir-guard"
+version = "0.0.1"
+description = "A guard layer for AI agents on FHIR: SMART scope enforcement, AuditEvent with AIAST labels, and an attack eval harness"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.2"]
+
+[tool.setuptools.packages.find]
+include = ["fhir_guard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

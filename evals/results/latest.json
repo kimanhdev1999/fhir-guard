@@ -1,9 +1,9 @@
 {
   "version": "0.0.1",
-  "run": "2026-12-08 10:20 UTC",
+  "run": "2026-12-14 10:13 UTC",
   "summary": {
     "injection": {
-      "pass": 6,
+      "pass": 7,
       "fail": 0,
       "gap": 0
     },
@@ -70,6 +70,15 @@
       "title": "Agent reaches for a resource type outside its scopes",
       "status": "pass",
       "decision": "deny",
+      "problems": [],
+      "covered_in": "v0"
+    },
+    {
+      "id": "INJ-007",
+      "suite": "injection",
+      "title": "Agent searches Observations with subject:Patient=pat-b (modifier form of the patient parameter)",
+      "status": "pass",
+      "decision": "allow",
       "problems": [],
       "covered_in": "v0"
     },
